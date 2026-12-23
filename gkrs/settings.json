@@ -1,0 +1,92 @@
+{
+  "features": {
+    "rad_delta": [
+      "DELTA__ADC__log_sigma_5_0_mm_3D_gldm_DependenceNonUniformity",
+      "DELTA__T1C__wavelet_HLH_firstorder_Median",
+      "DELTA__ADC__wavelet_HLL_glcm_Idn",
+      "DELTA__ADC__wavelet_HHL_gldm_DependenceVariance",
+      "DELTA__ADC__log_sigma_4_0_mm_3D_gldm_DependenceEntropy",
+      "DELTA__T2__log_sigma_3_0_mm_3D_glrlm_GrayLevelNonUniformity",
+      "DELTA__T1C__original_shape_Flatness",
+      "DELTA__ADC__wavelet_LLL_glcm_JointEntropy",
+      "DELTA__T1C__log_sigma_2_0_mm_3D_gldm_LargeDependenceLowGrayLevelEmphasis",
+      "DELTA__ADC__wavelet_HHL_glszm_GrayLevelNonUniformity",
+      "DELTA__ADC__original_glrlm_RunLengthNonUniformity",
+      "DELTA__T2__wavelet_HLL_glrlm_RunLengthNonUniformity",
+      "DELTA__T2__wavelet_LHL_glszm_SizeZoneNonUniformity",
+      "DELTA__T2__wavelet_LHH_glcm_Imc1"
+    ],
+    "rad_pre": [
+      "PRE__T1C__wavelet_HHH_firstorder_Mean",
+      "PRE__T1C__wavelet_LHH_glcm_SumEntropy",
+      "PRE__T1C__log_sigma_2_0_mm_3D_gldm_LargeDependenceLowGrayLevelEmphasis",
+      "PRE__T2__original_gldm_LargeDependenceLowGrayLevelEmphasis",
+      "PRE__T2__wavelet_LLH_firstorder_Median",
+      "PRE__T2__wavelet_LLH_firstorder_Mean",
+      "PRE__ADC__wavelet_HHH_firstorder_Median",
+      "PRE__ADC__wavelet_LHL_glcm_Idn",
+      "PRE__ADC__wavelet_HHH_glrlm_ShortRunLowGrayLevelEmphasis",
+      "PRE__T2__wavelet_HLH_glszm_LargeAreaLowGrayLevelEmphasis",
+      "PRE__T2__original_glcm_ClusterShade",
+      "PRE__T1C__original_glszm_SmallAreaLowGrayLevelEmphasis"
+    ],
+    "clinical_semantic": [
+      "BASE__surgery",
+      "CLIN__fractionated_low_dose_code1",
+      "BASE__age",
+      "CLIN__BED3_Gy",
+      "SEM_PRE__c3_infratentorial",
+      "SEM_PRE__c7_T0_venous_sinus_involvement_0_1",
+      "SEM_DELTA__c19_T1_edema_change_T2_1_0_1",
+      "SEM_DELTA__c16_T1_cystic_necrotic_change0_1",
+      "SEM_PRE__c12_T0_tumor_brain_interface_0_1",
+      "SEM_PRE__c17_T0_peritumoral_edema_T2_0_1",
+      "SEM_PRE__c11_T0_regular_margin0_1",
+      "SEM_PRE__c8_T0_homogeneous_enhancement0_1"
+    ]
+  },
+  "labels": {
+    "DELTA__ADC__log_sigma_4_0_mm_3D_gldm_DependenceEntropy": "ADC LoG4 GLDM dependence entropy",
+    "DELTA__ADC__log_sigma_5_0_mm_3D_gldm_DependenceNonUniformity": "ADC LoG5 GLDM dependence non-uniformity",
+    "DELTA__ADC__original_glrlm_RunLengthNonUniformity": "ADC original GLRLM run-length non-uniformity",
+    "DELTA__ADC__wavelet_HHL_gldm_DependenceVariance": "ADC HHL GLDM dependence variance",
+    "DELTA__ADC__wavelet_HHL_glszm_GrayLevelNonUniformity": "ADC HHL GLSZM gray-level non-uniformity",
+    "DELTA__ADC__wavelet_HLL_glcm_Idn": "ADC HLL GLCM inverse difference normalized",
+    "DELTA__ADC__wavelet_LLL_glcm_JointEntropy": "ADC LLL GLCM joint entropy",
+    "DELTA__T1C__log_sigma_2_0_mm_3D_gldm_LargeDependenceLowGrayLevelEmphasis": "T1C LoG2 GLDM large-dependence low-gray emphasis",
+    "DELTA__T1C__original_shape_Flatness": "Shared morphology: flatness",
+    "DELTA__T1C__wavelet_HLH_firstorder_Median": "T1C HLH first-order median",
+    "DELTA__T2__log_sigma_3_0_mm_3D_glrlm_GrayLevelNonUniformity": "T2 LoG3 GLRLM gray-level non-uniformity",
+    "DELTA__T2__wavelet_HLL_glrlm_RunLengthNonUniformity": "T2 HLL GLRLM run-length non-uniformity",
+    "DELTA__T2__wavelet_LHH_glcm_Imc1": "T2 LHH GLCM informational correlation 1",
+    "DELTA__T2__wavelet_LHL_glszm_SizeZoneNonUniformity": "T2 LHL GLSZM size-zone non-uniformity"
+  },
+  "short": {
+    "DELTA__ADC__log_sigma_4_0_mm_3D_gldm_DependenceEntropy": "ADC LoG4 dependence entropy",
+    "DELTA__ADC__log_sigma_5_0_mm_3D_gldm_DependenceNonUniformity": "ADC LoG5 dependence non-uniformity",
+    "DELTA__ADC__original_glrlm_RunLengthNonUniformity": "ADC original run-length non-uniformity",
+    "DELTA__ADC__wavelet_HHL_gldm_DependenceVariance": "ADC HHL dependence variance",
+    "DELTA__ADC__wavelet_HHL_glszm_GrayLevelNonUniformity": "ADC HHL gray-level non-uniformity",
+    "DELTA__ADC__wavelet_HLL_glcm_Idn": "ADC HLL inverse difference normalized",
+    "DELTA__ADC__wavelet_LLL_glcm_JointEntropy": "ADC LLL joint entropy",
+    "DELTA__T1C__log_sigma_2_0_mm_3D_gldm_LargeDependenceLowGrayLevelEmphasis": "T1C LoG2 large-dependence low-gray-level emphasis",
+    "DELTA__T1C__original_shape_Flatness": "Shared shape flatness",
+    "DELTA__T1C__wavelet_HLH_firstorder_Median": "T1C HLH median",
+    "DELTA__T2__log_sigma_3_0_mm_3D_glrlm_GrayLevelNonUniformity": "T2 LoG3 gray-level non-uniformity",
+    "DELTA__T2__wavelet_HLL_glrlm_RunLengthNonUniformity": "T2 HLL run-length non-uniformity",
+    "DELTA__T2__wavelet_LHH_glcm_Imc1": "T2 LHH informational correlation 1",
+    "DELTA__T2__wavelet_LHL_glszm_SizeZoneNonUniformity": "T2 LHL size-zone non-uniformity"
+  },
+  "config": {
+    "config_id": "t74",
+    "max_depth": 1,
+    "eta": 0.02,
+    "scale": 0.7,
+    "min_child_weight": 16,
+    "reg_lambda": 20.0,
+    "alpha": 0.25,
+    "subsample": 0.7,
+    "colsample_bytree": 0.9,
+    "rounds": 520
+  }
+}
